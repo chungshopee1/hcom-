@@ -6,6 +6,7 @@ import Icon from "./Icon";
 const nav = [
   { href: "/#dich-vu", label: "Dịch vụ" },
   { href: "/livestream-ai", label: "Bảng giá Livestream AI" },
+  { href: "/tinh-phi-shopee", label: "Tính phí Shopee" },
   { href: "/#quy-trinh", label: "Quy trình" },
   { href: "/#vi-sao", label: "Vì sao chọn HCOM" },
   { href: "/#faq", label: "Hỏi đáp" },

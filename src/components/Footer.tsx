@@ -19,6 +19,7 @@ export default function Footer() {
             <nav aria-label="Liên kết chân trang" className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium">
               <a className="cursor-pointer hover:text-white" href="/#dich-vu">Dịch vụ</a>
               <a className="cursor-pointer hover:text-white" href="/livestream-ai">Bảng giá Livestream AI</a>
+              <a className="cursor-pointer hover:text-white" href="/tinh-phi-shopee">Tính phí Shopee</a>
               <a className="cursor-pointer hover:text-white" href="/#faq">Hỏi đáp</a>
               <a className="cursor-pointer hover:text-white" href="#lien-he">Liên hệ</a>
             </nav>
