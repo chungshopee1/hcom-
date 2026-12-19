@@ -2,7 +2,7 @@ import Icon from "./Icon";
 import Reveal from "./Reveal";
 import { services, process, reasons, testimonials, faqs, stats, site, pricing, problemSolution, comparison, formCols, formRows, steps, type Status } from "@/lib/site";
 
-function Heading({ eyebrow, title, desc, light = false }: { eyebrow: string; title: string; desc?: string; light?: boolean }) {
+export function Heading({ eyebrow, title, desc, light = false }: { eyebrow: string; title: string; desc?: string; light?: boolean }) {
   return (
     <div className="mx-auto max-w-2xl text-center">
       <p className={`text-sm font-bold uppercase tracking-[.18em] ${light ? "text-sky-400" : "text-orange-700"}`}>{eyebrow}</p>
@@ -61,7 +61,7 @@ export function Services() {
                     <li key={p} className="flex items-start gap-2.5 text-[15px] text-ink/85"><Icon name="check" className="mt-0.5 h-4 w-4 shrink-0 text-orange-600" strokeWidth={2.6} />{p}</li>
                   ))}
                 </ul>
-                <a href="#lien-he" className="relative mt-7 inline-flex cursor-pointer items-center gap-2 text-sm font-bold text-brand-700 hover:gap-3 transition-all">Tư vấn dịch vụ <Icon name="arrow" className="h-4 w-4" /></a>
+                <a href={"href" in s ? (s as { href: string }).href : "#lien-he"} className="relative mt-7 inline-flex cursor-pointer items-center gap-2 text-sm font-bold text-brand-700 hover:gap-3 transition-all">{"cta" in s ? (s as { cta: string }).cta : "Tư vấn dịch vụ"} <Icon name="arrow" className="h-4 w-4" /></a>
               </article>
             </Reveal>
           ))}

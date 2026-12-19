@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FeeCalculator from "@/components/FeeCalculator";
+import CalcSwitch from "@/components/CalcSwitch";
 import { Contact } from "@/components/Sections";
 
 export const metadata: Metadata = {
@@ -26,6 +27,7 @@ export default function FeeToolPage() {
         </section>
         <section className="bg-sky-50 py-14 md:py-20">
           <div className="container-x">
+            <CalcSwitch active="shopee" />
             <FeeCalculator />
             <p className="mx-auto mt-10 max-w-3xl text-center text-sm leading-relaxed text-slate-body">Kết quả mang tính tham khảo. Mức phí thực tế phụ thuộc ngành hàng, loại shop và chính sách Shopee tại thời điểm bán. Bạn nên đối chiếu với chính sách phí hiện hành trên Kênh Người Bán.</p>
           </div>
