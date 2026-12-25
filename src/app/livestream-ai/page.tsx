@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Icon from "@/components/Icon";
 import { ProblemSolution, Comparison, FormComparison, Pricing, Steps, Contact } from "@/components/Sections";
+import LiveVideos from "@/components/LiveVideos";
 
 export const metadata: Metadata = {
   title: "Livestream AI Shopee – Bảng giá | HCOM GROUP",
@@ -29,6 +30,7 @@ export default function LivestreamAIPage() {
           </div>
         </section>
         <ProblemSolution />
+        <LiveVideos />
         <Comparison />
         <FormComparison />
         <Pricing />

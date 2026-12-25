@@ -332,3 +332,36 @@ export const serviceTrust = [
   { t: "Hỗ trợ 24/7", d: "Đồng hành cùng shop" },
   { t: "Hiệu quả", d: "Giải pháp tối ưu – bền vững" },
 ];
+
+// ===== Video Live AI của khách hàng (trang /livestream-ai) =====
+// Một khung phát chung, hết video này tự chuyển sang video kế tiếp theo thứ tự dưới đây.
+// Thêm video: chép file MP4 (H.264) và ảnh bìa JPG vào public/videos/ rồi thêm một dòng.
+export const liveVideos: { title: string; video: string; poster?: string }[] = [
+  { title: "Video 1", video: "/videos/video-1.mp4", poster: "/videos/video-1.jpg" },
+  { title: "Video 2", video: "/videos/video-2.mp4", poster: "/videos/video-2.jpg" },
+  { title: "Video 3", video: "/videos/video-3.mp4", poster: "/videos/video-3.jpg" },
+  { title: "Video 4", video: "/videos/video-4.mp4", poster: "/videos/video-4.jpg" },
+  { title: "Video 5", video: "/videos/video-5.mp4", poster: "/videos/video-5.jpg" },
+  { title: "Video 6", video: "/videos/video-6.mp4", poster: "/videos/video-6.jpg" },
+];
+
+// ===== Đối tác (trang chủ) =====
+// Thêm đối tác: chép logo vào public/partners/ rồi thêm một dòng.
+export const partners: { name: string; logo: string }[] = [
+  { name: "Elmich", logo: "/partners/elmich.webp" },
+  { name: "Inochi HN", logo: "/partners/inochi.webp" },
+  { name: "Age 20's", logo: "/partners/age20-s.webp" },
+  { name: "Dasique", logo: "/partners/dasique.webp" },
+  { name: "Datago", logo: "/partners/datago.webp" },
+  { name: "Labeau", logo: "/partners/labeau.webp" },
+  { name: "Lesmée", logo: "/partners/lesmee.webp" },
+  { name: "Chargee", logo: "/partners/chargee.webp" },
+  { name: "Cozy Nest", logo: "/partners/cozy-nest.webp" },
+  { name: "Thế Giới Đồ Nhựa", logo: "/partners/the-gioi-do-nhua.webp" },
+  { name: "ShiShang", logo: "/partners/shishang.webp" },
+  { name: "Mood Boutique", logo: "/partners/mood-boutique.webp" },
+  { name: "Mevi", logo: "/partners/mevi.webp" },
+  { name: "MinhNgocXShop", logo: "/partners/minhngocxshop.webp" },
+  { name: "Nayu Beauty Skincare", logo: "/partners/nayu-beauty-skincare.webp" },
+  { name: "Whey Sinh Viên", logo: "/partners/wheysinhvien.webp" },
+];
